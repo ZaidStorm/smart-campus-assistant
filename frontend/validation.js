@@ -15,4 +15,4 @@ form.addEventListener("submit", function(e) {
         alert("Enter valid email!");
         e.preventDefault();
     }
-});
+});"// Demo PR validation commit" 
