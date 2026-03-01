@@ -7,3 +7,10 @@ document.getElementById("loginForm").addEventListener("submit", function(e) {
         e.preventDefault();
     }
 });
+
+const emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+
+if (!email.match(emailPattern)) {
+    alert("Enter valid email!");
+    e.preventDefault();
+}
