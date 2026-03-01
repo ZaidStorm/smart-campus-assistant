@@ -11,11 +11,10 @@ function login(req, res) {
         u => u.email === email && u.password === password
     );
 
-    if (user) {
-        res.send("Login Successful");
-    } else {
-        res.status(401).send("Invalid Credentials");
-    }
+if (user) {
+    res.json({ message: "Login Successful", status: true });
+} else {
+    res.status(401).json({ message: "Invalid Credentials", status: false });
 }
 
 module.exports = { login };
